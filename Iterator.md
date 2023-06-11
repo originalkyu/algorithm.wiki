@@ -8,3 +8,16 @@
     * forward iterator
     * bidirectional iterator
     * random access iterator
+
+|STL Container|Iterator supproted|
+|-|-|
+| Vector |Random-Access|
+| List |Bidirectional|
+| Dequeue |Random-Access|
+| Map |Bidirectional|
+| Multimap |Bidirectional|
+| Set |Bidirectional|
+| MultiSet |Bidirectional|
+| Stack | Does not support|
+| Queue | Does not support|
+| Priority-Queue | Does not support|
